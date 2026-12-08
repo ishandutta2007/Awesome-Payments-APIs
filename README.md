@@ -31,6 +31,7 @@ Popular proprietary platforms with managed infrastructure, global reach, and dev
 | **[Square Payments](https://squareup.com)** | Ideal for in-person + online sales with hardware support. | ~2.9% + 30¢ (online), 2.6% + 10¢ (in-person) | Free basic POS app | ~$35B (Block) |
 | **[Stripe](https://stripe.com)** | Developer-first platform for cards, subscriptions, marketplaces, and global payments. Excellent APIs, Billing, Connect, and fraud tools (Radar).<grok-card data-id="bb64c3" data-type="citation_card" data-plain-type="render_inline_citation" ></grok-card> | ~2.9% + 30¢ per transaction | No free tier (pay-as-you-go) | ~$65B |
 | **[WePay](https://wepay.com)** | Focused on platforms and marketplaces with flexible payouts. | Custom per platform (typically ~2.9% + 30¢) | No free tier (pay-as-you-go) | ~$500B (JPMorgan Chase) |
+| **[IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent)** | Ed25519-signed prepaid spend-only API and Streamable HTTP MCP for virtual Visa/Mastercard cards, 150+ country eSIMs, 20,000+ gift cards, and KYT screening with zero crypto-withdrawal endpoints. | $0/month subscription; prepaid pay-as-you-go | Free keyless docs MCP (`https://imbawallet.com/mcp/docs`) and public OpenAPI 3.0.3 | Private (Asha Wallet LLC) |
 
 **Other notables**: Authorize.net, Lemon Squeezy (Stripe-owned MoR), Midtrans, Shopify Payments.
 
